@@ -1,0 +1,28 @@
+{
+  "name": "wei-cli",
+  "version": "1.0.0",
+  "description": "Dependency-free CLI and library to convert between Ethereum units (wei, gwei, ether, ...).",
+  "type": "module",
+  "bin": {
+    "wei": "src/cli.mjs"
+  },
+  "exports": "./src/convert.mjs",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ethereum",
+    "wei",
+    "gwei",
+    "ether",
+    "units",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
